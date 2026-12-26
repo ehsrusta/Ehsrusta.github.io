@@ -1,82 +1,175 @@
 <!doctype html>
 <html lang="de">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Ehsan Technical Services – Elektronik, Computer-Service, technische Instandhaltung und technische Zusammenarbeit in Lüneburg und Umgebung.">
-<title>Ehsan Technical Services | Technical Solutions</title>
-<style>
-:root{--bg:#081321;--panel:#101f31;--panel2:#14283d;--ink:#f3f7fb;--muted:#b7c5d3;--cyan:#54d6e8;--line:#294157;--white:#fff}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,Arial,sans-serif}
-a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
-header{position:sticky;top:0;z-index:5;background:#081321ed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:.04em}.brand span{color:var(--cyan)}
-nav{display:flex;align-items:center;gap:22px;font-size:.94rem;color:var(--muted)}nav a:hover{color:var(--cyan)}
-select{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:9px}
-.hero{padding:90px 0 76px;background:radial-gradient(ellipse at 75% 15%,#12465a 0,transparent 42%),linear-gradient(135deg,#081321,#0c2032)}
-.eyebrow{color:var(--cyan);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem}
-h1{font-size:clamp(2.5rem,6vw,5rem);line-height:1.04;max-width:850px;margin:18px 0}
-.lead{font-size:clamp(1.05rem,2vw,1.3rem);color:var(--muted);max-width:720px}
-.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-block;padding:13px 20px;border-radius:12px;font-weight:750;background:var(--cyan);color:#06202a}.btn.alt{background:transparent;color:var(--ink);border:1px solid #547086}
-section{padding:72px 0}.section-head{max-width:700px;margin-bottom:30px}h2{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.15;margin:8px 0 12px}.muted{color:var(--muted)}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:24px}.card .ico{font-size:1.8rem}.card h3{margin:12px 0 8px}.tagrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}.tag{border:1px solid var(--line);border-radius:99px;padding:6px 11px;color:var(--muted);font-size:.85rem}
-.about{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}.aboutbox{background:linear-gradient(145deg,#12344a,#0d1b2b);border:1px solid var(--line);border-radius:22px;padding:30px}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.step{border-left:2px solid var(--cyan);padding:4px 0 4px 18px}
-.contact{background:linear-gradient(135deg,#102b40,#0b1928);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.contactgrid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}.contactlinks{display:grid;gap:12px}.contactitem{padding:15px 17px;border:1px solid var(--line);border-radius:12px;background:#0a1a2a}
-footer{padding:25px 0;color:var(--muted);font-size:.9rem}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.note{font-size:.85rem;color:#91a5b8;margin-top:18px}.wa-float{position:fixed;right:18px;bottom:18px;z-index:10;background:#19b765;color:#062718;font-weight:800;padding:13px 18px;border-radius:999px;box-shadow:0 8px 28px #0008}.wa-float:hover{filter:brightness(1.08)}
-@media(max-width:800px){nav{gap:12px}.grid{grid-template-columns:1fr 1fr}.about,.contactgrid{grid-template-columns:1fr}.steps{grid-template-columns:1fr}}
-@media(max-width:560px){.nav{flex-wrap:wrap;padding:12px 0}nav{order:3;width:100%;overflow:auto;padding-bottom:5px}.grid{grid-template-columns:1fr}.hero{padding:65px 0 55px}section{padding:55px 0}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ehsan Technical Services in Lüneburg: technische Unterstützung, Computer-Service, Elektronik und Instandhaltung.">
+  <meta name="theme-color" content="#081321">
+  <title>Ehsan Technical Services | Elektronik & technischer Service in Lüneburg</title>
+  <style>
+    :root{--bg:#081321;--panel:#101f31;--panel2:#14283d;--ink:#f3f7fb;--muted:#b7c5d3;--cyan:#54d6e8;--line:#294157;--green:#18b96b}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:#081321ed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:850;letter-spacing:.04em;font-size:1.05rem}.brand span{color:var(--cyan)}
+    nav{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+    nav a{color:var(--muted)}nav a:hover{color:var(--cyan)}
+    select{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px}
+    .hero{padding:90px 0 72px;background:radial-gradient(ellipse at 75% 15%,#12465a 0,transparent 42%),linear-gradient(130deg,#081321,#0d2032)}
+    .eyebrow{color:var(--cyan);font-weight:750;letter-spacing:.14em;text-transform:uppercase}
+    h1{font-size:clamp(2.5rem,6vw,4.7rem);line-height:1.04;max-width:850px;margin:18px 0}
+    .lead{font-size:1.2rem;color:var(--muted);max-width:740px}
+    .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-block;padding:14px 22px;border-radius:13px;font-weight:800;border:1px solid var(--line)}
+    .primary{background:var(--cyan);color:#06202a;border-color:var(--cyan)}.secondary{background:transparent}
+    section{padding:70px 0}
+    .section-head{max-width:720px;margin-bottom:28px}
+    h2{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.15;margin:0 0 12px}
+    .muted{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:22px;padding:25px}
+    .symbol{font-size:1.8rem;color:var(--cyan)}
+    .card h3{margin:10px 0 8px;font-size:1.2rem}
+    .two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+    .pill{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:7px 13px;color:var(--muted);margin:5px 6px 0 0}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .step{padding:20px;border:1px solid var(--line);border-radius:18px;background:var(--panel)}
+    .step b{color:var(--cyan);font-size:1.3rem}
+    .contact{background:linear-gradient(145deg,#102a40,#0b1928);border:1px solid var(--line);border-radius:24px;padding:30px}
+    footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem}
+    .wa{position:fixed;right:22px;bottom:22px;z-index:20;background:var(--green);color:#062116;padding:13px 20px;border-radius:99px;font-weight:850;box-shadow:0 8px 28px #0006}
+    @media(max-width:760px){.nav{padding:14px 0;align-items:flex-start;flex-direction:column}nav{gap:12px;font-size:.92rem}.hero{padding:64px 0 55px}.grid,.two,.steps{grid-template-columns:1fr}.wa{right:14px;bottom:14px}}
+  </style>
 </head>
 <body>
-<header><div class="wrap nav">
-<a class="brand" href="#home">EHSAN <span>TECHNICAL SERVICES</span></a>
-<nav><a href="#services" data-i="navServices">Services</a><a href="#about" data-i="navAbout">About</a><a href="#cooperation" data-i="navCoop">Cooperation</a><a href="#contact" data-i="navContact">Contact</a></nav>
-<select id="lang" aria-label="Language"><option value="de">Deutsch</option><option value="fa">فارسی</option><option value="en">English</option><option value="tr">Türkçe</option></select>
-</div></header>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home">EHSAN <span>TECHNICAL SERVICES</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#services" data-i18n="navServices">Leistungen</a>
+      <a href="#about" data-i18n="navAbout">Über mich</a>
+      <a href="#cooperation" data-i18n="navCoop">Zusammenarbeit</a>
+      <a href="#contact" data-i18n="navContact">Kontakt</a>
+      <select id="language" aria-label="Language">
+        <option value="de">Deutsch</option><option value="fa">فارسی</option><option value="en">English</option><option value="tr">Türkçe</option>
+      </select>
+    </nav>
+  </div>
+</header>
+
 <main>
-<section class="hero" id="home"><div class="wrap">
-<div class="eyebrow" data-i="eyebrow">Electronics · Repair · Technical Support</div>
-<h1 data-i="headline">Technical solutions.<br>Reliable service.</h1>
-<p class="lead" data-i="intro">Practical technical support in electronics, computer service and equipment maintenance — based in Lüneburg, Germany.</p>
-<div class="actions"><a class="btn" href="#contact" data-i="ctaContact">Get in touch</a><a class="btn alt" href="#services" data-i="ctaServices">Explore services</a></div>
-<div class="tagrow"><span class="tag">Lüneburg, Germany</span><span class="tag">DE · FA · EN · TR</span><span class="tag" data-i="tagByRequest">Projects by arrangement</span></div>
-</div></section>
-<section id="services"><div class="wrap">
-<div class="section-head"><div class="eyebrow" data-i="servicesEyebrow">What I can help with</div><h2 data-i="servicesTitle">Technical services</h2><p class="muted" data-i="servicesIntro">A practical skill set for troubleshooting, repair support and technical projects.</p></div>
-<div class="grid">
-<article class="card"><div class="ico">⌁</div><h3 data-i="s1title">Electronics & PCB</h3><p class="muted" data-i="s1text">Basic board-level troubleshooting, soldering, component replacement support and electronic diagnostics.</p></article>
-<article class="card"><div class="ico">▣</div><h3 data-i="s2title">Computer service</h3><p class="muted" data-i="s2text">Desktop and laptop setup, hardware troubleshooting, Windows installation, drivers and software support.</p></article>
-<article class="card"><div class="ico">⚙</div><h3 data-i="s3title">Technical maintenance</h3><p class="muted" data-i="s3text">Technical fault-finding and maintenance support for equipment, with a careful and methodical approach.</p></article>
-<article class="card"><div class="ico">⌗</div><h3 data-i="s4title">CNC & production</h3><p class="muted" data-i="s4text">CNC machine operation and production experience; open to suitable manufacturing and technical roles.</p></article>
-<article class="card"><div class="ico">▤</div><h3 data-i="s5title">Office equipment</h3><p class="muted" data-i="s5text">Computer, printer and office equipment troubleshooting and service support.</p></article>
-<article class="card"><div class="ico">✉</div><h3 data-i="s6title">Technical cooperation</h3><p class="muted" data-i="s6text">Available to discuss repair assignments, project support, part-time work and employment opportunities.</p></article>
-</div></div></section>
-<section id="about"><div class="wrap about">
-<div><div class="eyebrow" data-i="aboutEyebrow">About</div><h2 data-i="aboutTitle">Hands-on experience. A problem-solving mindset.</h2><p class="muted" data-i="aboutText">I have a background in electronics and practical experience in computer service, electronic troubleshooting and industrial production. I value careful work, clear communication and continuous learning.</p><p class="muted" data-i="aboutText2">Based in Lüneburg, Germany. I can communicate in Persian, Turkish, English and German.</p></div>
-<div class="aboutbox"><h3 data-i="focusTitle">Areas of experience</h3><div class="tagrow"><span class="tag">Electronics</span><span class="tag">PCB work</span><span class="tag">Soldering</span><span class="tag">Multimeter</span><span class="tag">Oscilloscope</span><span class="tag">PC hardware</span><span class="tag">Windows</span><span class="tag">CNC operation</span><span class="tag">Production</span></div><p class="note" data-i="profileNote">Specific services and project scope are agreed individually before work begins.</p></div>
-</div></section>
-<section id="cooperation"><div class="wrap"><div class="section-head"><div class="eyebrow" data-i="coopEyebrow">Let's work together</div><h2 data-i="coopTitle">Open to projects and opportunities</h2><p class="muted" data-i="coopIntro">I welcome enquiries from private customers, small businesses, workshops and employers in Lüneburg and the surrounding area.</p></div>
-<div class="steps"><div class="step"><h3 data-i="step1">1. Describe the task</h3><p class="muted" data-i="step1text">Send a short description of the issue, project or role.</p></div><div class="step"><h3 data-i="step2">2. Discuss the details</h3><p class="muted" data-i="step2text">We clarify requirements, timing and whether I can help.</p></div><div class="step"><h3 data-i="step3">3. Agree next steps</h3><p class="muted" data-i="step3text">If it is a good fit, we agree the scope and next steps.</p></div></div>
-</div></section>
-<section class="contact" id="contact"><div class="wrap contactgrid">
-<div><div class="eyebrow" data-i="contactEyebrow">Contact</div><h2 data-i="contactTitle">Tell me what you need.</h2><p class="muted" data-i="contactIntro">For service enquiries, project discussions or job opportunities, please send an email. I will get back to you as soon as possible.</p></div>
-<div class="contactlinks"><a class="contactitem" href="mailto:ehsrusta7@gmail.com"><strong>Email</strong><br><span class="muted">ehsrusta7@gmail.com</span></a><div class="contactitem"><strong data-i="locationLabel">Location</strong><br><span class="muted">Lüneburg, Niedersachsen, Deutschland</span></div><a class="btn" href="https://wa.me/491773845614" target="_blank" rel="noopener" data-i="whatsappBtn">Chat on WhatsApp</a><a class="contactitem" href="mailto:ehsrusta7@gmail.com?subject=Enquiry%20-%20Ehsan%20Technical%20Services"><strong data-i="emailBtn">Send an email</strong><br><span class="muted">ehsrusta7@gmail.com</span></a></div>
-</div></section>
+  <section class="hero" id="home">
+    <div class="wrap">
+      <div class="eyebrow" data-i18n="eyebrow">Elektronik · Reparatur · technischer Support</div>
+      <h1 data-i18n="heroTitle">Technische Lösungen. Zuverlässiger Service.</h1>
+      <p class="lead" data-i18n="heroLead">Praktische technische Unterstützung in Elektronik, Computerservice und Gerätewartung – mit Standort in Lüneburg.</p>
+      <div class="actions">
+        <a class="btn primary" href="#contact" data-i18n="contactBtn">Kontakt aufnehmen</a>
+        <a class="btn secondary" href="#services" data-i18n="servicesBtn">Leistungen ansehen</a>
+      </div>
+      <div style="margin-top:24px"><span class="pill">Lüneburg, Germany</span><span class="pill">DE · FA · EN · TR</span></div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow" data-i18n="servicesEyebrow">Was ich anbiete</div><h2 data-i18n="servicesTitle">Technische Unterstützung</h2><p class="muted" data-i18n="servicesIntro">Praktische Hilfe bei technischen Problemen – transparent und nach vorheriger Absprache.</p></div>
+      <div class="grid">
+        <article class="card"><div class="symbol">⌘</div><h3 data-i18n="s1Title">Computer & Laptop-Service</h3><p class="muted" data-i18n="s1Text">Fehlersuche, Einrichtung von Windows und Software, Treiberinstallation sowie Unterstützung bei PC- und Laptopproblemen.</p></article>
+        <article class="card"><div class="symbol">⌁</div><h3 data-i18n="s2Title">Elektronik & Fehlersuche</h3><p class="muted" data-i18n="s2Text">Technische Prüfung und systematische Fehlersuche an geeigneten elektronischen Geräten und Baugruppen.</p></article>
+        <article class="card"><div class="symbol">⚙</div><h3 data-i18n="s3Title">Technische Instandhaltung</h3><p class="muted" data-i18n="s3Text">Unterstützung bei Wartung, Funktionskontrolle und technischer Dokumentation von Geräten.</p></article>
+        <article class="card"><div class="symbol">▤</div><h3 data-i18n="s4Title">Drucker & Bürogeräte</h3><p class="muted" data-i18n="s4Text">Einrichtung, grundlegende Fehlerdiagnose und Unterstützung bei Druckern und Bürogeräten.</p></article>
+        <article class="card"><div class="symbol">▦</div><h3 data-i18n="s5Title">CNC & Produktion</h3><p class="muted" data-i18n="s5Text">Berufliche Erfahrung in der Bedienung von CNC-Maschinen und Produktionsanlagen – offen für passende Einsätze in Unternehmen.</p></article>
+        <article class="card"><div class="symbol">▧</div><h3 data-i18n="s6Title">Technische Unterstützung</h3><p class="muted" data-i18n="s6Text">Praktische Unterstützung bei Installation, Konfiguration und allgemeinen technischen Aufgaben nach Absprache.</p></article>
+      </div>
+      <p class="muted" style="font-size:.9rem;margin-top:18px" data-i18n="scopeNote">Hinweis: Elektroinstallationen an Gebäudeanlagen und zulassungspflichtige Arbeiten werden nicht angeboten. Umfang und Machbarkeit werden vorab abgestimmt.</p>
+    </div>
+  </section>
+
+  <section id="about" style="background:#0b1928">
+    <div class="wrap two">
+      <div><div class="eyebrow" data-i18n="aboutEyebrow">Über mich</div><h2 data-i18n="aboutTitle">Technischer Hintergrund und praktische Erfahrung</h2><p class="muted" data-i18n="aboutText">Ich habe einen technischen Ausbildungshintergrund und praktische Erfahrung in Elektronik, Computer-Service, Fehlersuche und industrieller Produktion. Ich arbeite sorgfältig, lerne schnell und lege Wert auf klare Kommunikation.</p></div>
+      <div class="card"><h3 data-i18n="skillsTitle">Kompetenzen</h3><span class="pill">Elektronik</span><span class="pill">PC & Laptop</span><span class="pill">Windows</span><span class="pill">Multimeter</span><span class="pill">Löten</span><span class="pill">PCB</span><span class="pill">CNC-Bedienung</span><span class="pill">Instandhaltung</span><span class="pill">Technische Fehlersuche</span><p class="muted" style="margin-top:18px" data-i18n="languagesText">Kommunikation auf Persisch, Türkisch, Englisch und Deutsch.</p></div>
+    </div>
+  </section>
+
+  <section id="cooperation">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow" data-i18n="coopEyebrow">Für Unternehmen</div><h2 data-i18n="coopTitle">Zusammenarbeit & berufliche Möglichkeiten</h2><p class="muted" data-i18n="coopIntro">Ich bin auch an einer Mitarbeit in technischen Teams interessiert – insbesondere in Elektronik, Reparatur, technischer Instandhaltung und CNC-Produktion.</p></div>
+      <div class="steps">
+        <div class="step"><b>01</b><h3 data-i18n="step1Title">Kontakt</h3><p class="muted" data-i18n="step1Text">Beschreiben Sie kurz Ihre Anfrage oder die offene Position.</p></div>
+        <div class="step"><b>02</b><h3 data-i18n="step2Title">Austausch</h3><p class="muted" data-i18n="step2Text">Wir besprechen Anforderungen, Aufgaben und mögliche Zusammenarbeit.</p></div>
+        <div class="step"><b>03</b><h3 data-i18n="step3Title">Nächster Schritt</h3><p class="muted" data-i18n="step3Text">Bei Interesse können Lebenslauf und weitere Informationen direkt angefragt werden.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" style="padding-top:20px">
+    <div class="wrap contact">
+      <div class="eyebrow" data-i18n="contactEyebrow">Kontakt</div><h2 data-i18n="contactTitle">Sprechen wir über Ihr Anliegen.</h2>
+      <p class="muted" data-i18n="contactText">Schreiben Sie mir direkt über WhatsApp. Bitte senden Sie eine kurze Beschreibung des Geräts oder Ihrer Anfrage.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://wa.me/491773845614" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn secondary" href="https://www.instagram.com/herr_rusta/" target="_blank" rel="noopener">Instagram: @herr_rusta</a>
+      </div>
+      <p class="muted" style="margin-top:20px">Lüneburg, Germany</p>
+    </div>
+  </section>
 </main>
-<a class="wa-float" href="https://wa.me/491773845614" target="_blank" rel="noopener" aria-label="WhatsApp contact">WhatsApp ↗</a>
-<footer><div class="wrap foot"><span>© <span id="year"></span> Ehsan Technical Services</span><span data-i="footerLine">Technical services & cooperation · Lüneburg, Germany</span></div><div class="wrap note" data-i="legalNote">This is an initial presentation website. Before commercial launch, add the legally required German Impressum and Datenschutzerklärung, and confirm the exact services and business details.</div></footer>
+<footer><div class="wrap">© <span id="year"></span> Ehsan Technical Services · Lüneburg</div></footer>
+<a class="wa" href="https://wa.me/491773845614" target="_blank" rel="noopener">WhatsApp ↗</a>
+
 <script>
 const translations={
-de:{navServices:"Leistungen",navAbout:"Über mich",navCoop:"Zusammenarbeit",navContact:"Kontakt",eyebrow:"Elektronik · Reparatur · Technischer Support",headline:"Technische Lösungen.<br>Zuverlässiger Service.",intro:"Praktische technische Unterstützung in Elektronik, Computerservice und Gerätewartung — mit Standort in Lüneburg.",ctaContact:"Kontakt aufnehmen",ctaServices:"Leistungen ansehen",tagByRequest:"Projekte nach Absprache",servicesEyebrow:"Wobei ich helfen kann",servicesTitle:"Technische Leistungen",servicesIntro:"Praktische Kenntnisse für Fehlersuche, Reparaturunterstützung und technische Projekte.",s1title:"Elektronik & Leiterplatten",s1text:"Unterstützung bei der Fehlersuche auf Baugruppen, Lötarbeiten, Bauteiltausch und elektronischer Diagnose.",s2title:"Computer-Service",s2text:"Einrichtung von PCs und Laptops, Hardware-Fehlersuche, Windows-Installation, Treiber und Software.",s3title:"Technische Instandhaltung",s3text:"Technische Fehlersuche und Unterstützung bei der Wartung von Geräten — sorgfältig und systematisch.",s4title:"CNC & Produktion",s4text:"Erfahrung in der CNC-Maschinenbedienung und Produktion; offen für passende technische Tätigkeiten.",s5title:"Bürogeräte",s5text:"Fehlersuche und Serviceunterstützung für Computer, Drucker und Bürogeräte.",s6title:"Technische Zusammenarbeit",s6text:"Anfragen zu Reparaturaufträgen, Projektunterstützung, Teilzeit und Beschäftigungsmöglichkeiten willkommen.",aboutEyebrow:"Über mich",aboutTitle:"Praktische Erfahrung. Lösungsorientiertes Denken.",aboutText:"Ich habe einen fachlichen Hintergrund in Elektronik und praktische Erfahrung im Computerservice, bei der Fehlersuche an elektronischen Geräten und in der industriellen Produktion. Sorgfalt, klare Kommunikation und kontinuierliches Lernen sind mir wichtig.",aboutText2:"Ich lebe in Lüneburg und kommuniziere auf Persisch, Türkisch, Englisch und Deutsch.",focusTitle:"Erfahrungsbereiche",profileNote:"Konkrete Leistungen und der Projektumfang werden vorab individuell abgestimmt.",coopEyebrow:"Zusammenarbeit",coopTitle:"Offen für Projekte und neue Möglichkeiten",coopIntro:"Ich freue mich über Anfragen von Privatkunden, kleinen Unternehmen, Werkstätten und Arbeitgebern in Lüneburg und Umgebung.",step1:"1. Aufgabe beschreiben",step1text:"Senden Sie eine kurze Beschreibung des Problems, Projekts oder der Stelle.",step2:"2. Einzelheiten besprechen",step2text:"Wir klären Anforderungen, Zeitrahmen und ob ich unterstützen kann.",step3:"3. Nächste Schritte vereinbaren",step3text:"Wenn es passt, stimmen wir Umfang und weiteres Vorgehen ab.",contactEyebrow:"Kontakt",contactTitle:"Wobei kann ich helfen?",contactIntro:"Für Serviceanfragen, Projektgespräche oder Jobangebote schreiben Sie mir bitte eine E-Mail. Ich melde mich schnellstmöglich zurück.",locationLabel:"Standort",emailBtn:"E-Mail senden",whatsappBtn:"Über WhatsApp schreiben",footerLine:"Technische Dienstleistungen & Zusammenarbeit · Lüneburg",legalNote:"Dies ist eine erste Präsentationswebsite. Vor einem gewerblichen Start müssen das rechtlich erforderliche Impressum und die Datenschutzerklärung ergänzt und die genauen Geschäftsangaben geprüft werden."},
-fa:{navServices:"خدمات",navAbout:"درباره من",navCoop:"همکاری",navContact:"تماس",eyebrow:"الکترونیک · تعمیرات · پشتیبانی فنی",headline:"راهکارهای فنی.<br>خدمات قابل اعتماد.",intro:"ارائه پشتیبانی فنی در زمینه الکترونیک، خدمات کامپیوتر و نگهداری تجهیزات — مستقر در لونبورگ آلمان.",ctaContact:"ارتباط با من",ctaServices:"مشاهده خدمات",tagByRequest:"پروژه با توافق قبلی",servicesEyebrow:"زمینه‌های همکاری",servicesTitle:"خدمات فنی",servicesIntro:"مهارت‌های عملی برای عیب‌یابی، پشتیبانی تعمیرات و پروژه‌های فنی.",s1title:"الکترونیک و برد",s1text:"عیب‌یابی اولیه بردهای الکترونیکی، لحیم‌کاری، پشتیبانی تعویض قطعات و بررسی مدارات.",s2title:"خدمات کامپیوتر",s2text:"راه‌اندازی کامپیوتر و لپ‌تاپ، عیب‌یابی سخت‌افزار، نصب ویندوز، درایورها و نرم‌افزار.",s3title:"نگهداری فنی تجهیزات",s3text:"عیب‌یابی فنی و کمک در نگهداری تجهیزات با رویکردی دقیق و مرحله‌به‌مرحله.",s4title:"CNC و تولید",s4text:"دارای تجربه کار با ماشین‌آلات CNC و محیط تولید؛ علاقه‌مند به فرصت‌های فنی و صنعتی مناسب.",s5title:"تجهیزات اداری",s5text:"عیب‌یابی و پشتیبانی سرویس کامپیوتر، پرینتر و تجهیزات اداری.",s6title:"همکاری فنی",s6text:"آماده بررسی درخواست‌های تعمیر، همکاری پروژه‌ای، کار پاره‌وقت و فرصت‌های استخدامی.",aboutEyebrow:"درباره من",aboutTitle:"تجربه عملی و نگاه مسئله‌محور",aboutText:"دارای پیش‌زمینه تحصیلی در الکترونیک و تجربه عملی در خدمات کامپیوتر، عیب‌یابی تجهیزات الکترونیکی و تولید صنعتی هستم. دقت، ارتباط روشن و یادگیری مداوم برایم اهمیت دارد.",aboutText2:"ساکن لونبورگ آلمان؛ مسلط به ارتباط به زبان‌های فارسی، ترکی، انگلیسی و آلمانی.",focusTitle:"زمینه‌های تجربه",profileNote:"نوع خدمات و محدوده هر پروژه پیش از شروع، به‌صورت جداگانه توافق می‌شود.",coopEyebrow:"همکاری",coopTitle:"آماده همکاری در پروژه‌ها و فرصت‌های جدید",coopIntro:"از پیام مشتریان، کسب‌وکارهای کوچک، کارگاه‌ها و کارفرمایان در لونبورگ و مناطق اطراف استقبال می‌کنم.",step1:"۱. توضیح درخواست",step1text:"شرح کوتاهی از مشکل، پروژه یا موقعیت شغلی ارسال کنید.",step2:"۲. بررسی جزئیات",step2text:"نیازها، زمان‌بندی و امکان همکاری را بررسی می‌کنیم.",step3:"۳. توافق برای ادامه",step3text:"در صورت تناسب، محدوده کار و مراحل بعدی را مشخص می‌کنیم.",contactEyebrow:"تماس",contactTitle:"چه کمکی از دستم برمی‌آید؟",contactIntro:"برای درخواست خدمات، گفت‌وگو درباره پروژه یا فرصت شغلی، لطفاً ایمیل بفرستید. در اولین فرصت پاسخ می‌دهم.",locationLabel:"موقعیت",emailBtn:"ارسال ایمیل",whatsappBtn:"پیام در واتساپ",footerLine:"خدمات فنی و همکاری · لونبورگ آلمان",legalNote:"این نسخه اولیه سایت معرفی است. پیش از شروع فعالیت تجاری باید بخش‌های قانونی Impressum و Datenschutzerklärung آلمان اضافه و اطلاعات دقیق کسب‌وکار بررسی شود."},
-en:{navServices:"Services",navAbout:"About",navCoop:"Cooperation",navContact:"Contact",eyebrow:"Electronics · Repair · Technical Support",headline:"Technical solutions.<br>Reliable service.",intro:"Practical technical support in electronics, computer service and equipment maintenance — based in Lüneburg, Germany.",ctaContact:"Get in touch",ctaServices:"Explore services",tagByRequest:"Projects by arrangement",servicesEyebrow:"What I can help with",servicesTitle:"Technical services",servicesIntro:"A practical skill set for troubleshooting, repair support and technical projects.",s1title:"Electronics & PCB",s1text:"Basic board-level troubleshooting, soldering, component replacement support and electronic diagnostics.",s2title:"Computer service",s2text:"Desktop and laptop setup, hardware troubleshooting, Windows installation, drivers and software support.",s3title:"Technical maintenance",s3text:"Technical fault-finding and maintenance support for equipment, with a careful and methodical approach.",s4title:"CNC & production",s4text:"CNC machine operation and production experience; open to suitable manufacturing and technical roles.",s5title:"Office equipment",s5text:"Computer, printer and office equipment troubleshooting and service support.",s6title:"Technical cooperation",s6text:"Available to discuss repair assignments, project support, part-time work and employment opportunities.",aboutEyebrow:"About",aboutTitle:"Hands-on experience. A problem-solving mindset.",aboutText:"I have a background in electronics and practical experience in computer service, electronic troubleshooting and industrial production. I value careful work, clear communication and continuous learning.",aboutText2:"Based in Lüneburg, Germany. I can communicate in Persian, Turkish, English and German.",focusTitle:"Areas of experience",profileNote:"Specific services and project scope are agreed individually before work begins.",coopEyebrow:"Let's work together",coopTitle:"Open to projects and opportunities",coopIntro:"I welcome enquiries from private customers, small businesses, workshops and employers in Lüneburg and the surrounding area.",step1:"1. Describe the task",step1text:"Send a short description of the issue, project or role.",step2:"2. Discuss the details",step2text:"We clarify requirements, timing and whether I can help.",step3:"3. Agree next steps",step3text:"If it is a good fit, we agree the scope and next steps.",contactEyebrow:"Contact",contactTitle:"Tell me what you need.",contactIntro:"For service enquiries, project discussions or job opportunities, please send an email. I will get back to you as soon as possible.",locationLabel:"Location",emailBtn:"Send an email",whatsappBtn:"Chat on WhatsApp",footerLine:"Technical services & cooperation · Lüneburg, Germany",legalNote:"This is an initial presentation website. Before commercial launch, add the legally required German Impressum and Datenschutzerklärung, and confirm the exact services and business details."},
-tr:{navServices:"Hizmetler",navAbout:"Hakkımda",navCoop:"İş birliği",navContact:"İletişim",eyebrow:"Elektronik · Onarım · Teknik Destek",headline:"Teknik çözümler.<br>Güvenilir hizmet.",intro:"Elektronik, bilgisayar servisi ve ekipman bakımı alanlarında pratik teknik destek — Lüneburg, Almanya.",ctaContact:"İletişime geç",ctaServices:"Hizmetleri incele",tagByRequest:"Anlaşmaya göre projeler",servicesEyebrow:"Yardımcı olabileceğim alanlar",servicesTitle:"Teknik hizmetler",servicesIntro:"Arıza tespiti, onarım desteği ve teknik projeler için pratik beceriler.",s1title:"Elektronik ve PCB",s1text:"Elektronik kartlarda temel arıza tespiti, lehimleme, komponent değişimi desteği ve elektronik teşhis.",s2title:"Bilgisayar servisi",s2text:"Masaüstü ve dizüstü bilgisayar kurulumu, donanım arıza tespiti, Windows, sürücü ve yazılım desteği.",s3title:"Teknik bakım",s3text:"Ekipmanlar için dikkatli ve sistematik teknik arıza tespiti ve bakım desteği.",s4title:"CNC ve üretim",s4text:"CNC makine kullanımı ve üretim deneyimi; uygun teknik ve üretim pozisyonlarına açık.",s5title:"Ofis ekipmanları",s5text:"Bilgisayar, yazıcı ve ofis ekipmanlarında arıza tespiti ve servis desteği.",s6title:"Teknik iş birliği",s6text:"Onarım işleri, proje desteği, yarı zamanlı çalışma ve iş fırsatları hakkında görüşmeye açığım.",aboutEyebrow:"Hakkımda",aboutTitle:"Uygulamalı deneyim. Çözüm odaklı yaklaşım.",aboutText:"Elektronik alanında eğitim geçmişim; bilgisayar servisi, elektronik arıza tespiti ve endüstriyel üretimde pratik deneyimim var. Dikkatli çalışmaya, açık iletişime ve sürekli öğrenmeye önem veriyorum.",aboutText2:"Almanya'nın Lüneburg şehrinde yaşıyorum. Farsça, Türkçe, İngilizce ve Almanca iletişim kurabiliyorum.",focusTitle:"Deneyim alanları",profileNote:"Hizmetlerin kapsamı ve proje ayrıntıları işe başlamadan önce karşılıklı olarak belirlenir.",coopEyebrow:"Birlikte çalışalım",coopTitle:"Projeler ve yeni fırsatlar için açığım",coopIntro:"Lüneburg ve çevresindeki bireysel müşterilerden, küçük işletmelerden, atölyelerden ve işverenlerden gelecek talepleri memnuniyetle karşılarım.",step1:"1. İhtiyacı anlatın",step1text:"Sorun, proje veya pozisyon hakkında kısa bir açıklama gönderin.",step2:"2. Ayrıntıları görüşelim",step2text:"Gereksinimleri, zamanı ve nasıl destek olabileceğimi netleştirelim.",step3:"3. Sonraki adımları belirleyelim",step3text:"Uygun olursa iş kapsamını ve sonraki adımları kararlaştıralım.",contactEyebrow:"İletişim",contactTitle:"Nasıl yardımcı olabilirim?",contactIntro:"Servis talepleri, proje görüşmeleri veya iş fırsatları için lütfen e-posta gönderin. En kısa sürede dönüş yapacağım.",locationLabel:"Konum",emailBtn:"E-posta gönder",whatsappBtn:"WhatsApp üzerinden yaz",footerLine:"Teknik hizmetler ve iş birliği · Lüneburg, Almanya",legalNote:"Bu, tanıtım sitesinin ilk sürümüdür. Ticari faaliyete başlamadan önce Almanya'da gerekli Impressum ve Datenschutzerklärung bölümleri eklenmeli ve işletme bilgileri doğrulanmalıdır."}
-};
-function setLang(lang){const d=translations[lang]||translations.de;document.documentElement.lang=lang;document.documentElement.dir=lang==="fa"?"rtl":"ltr";document.querySelectorAll("[data-i]").forEach(el=>{const k=el.dataset.i;if(d[k])el.innerHTML=d[k]});}
-document.getElementById("lang").addEventListener("change",e=>setLang(e.target.value));
-document.getElementById("year").textContent=new Date().getFullYear();setLang("de");
+de:{
+navServices:"Leistungen",navAbout:"Über mich",navCoop:"Zusammenarbeit",navContact:"Kontakt",
+eyebrow:"Elektronik · Reparatur · technischer Support",heroTitle:"Technische Lösungen. Zuverlässiger Service.",heroLead:"Praktische technische Unterstützung in Elektronik, Computerservice und Gerätewartung – mit Standort in Lüneburg.",contactBtn:"Kontakt aufnehmen",servicesBtn:"Leistungen ansehen",
+servicesEyebrow:"Was ich anbiete",servicesTitle:"Technische Unterstützung",servicesIntro:"Praktische Hilfe bei technischen Problemen – transparent und nach vorheriger Absprache.",
+s1Title:"Computer & Laptop-Service",s1Text:"Fehlersuche, Einrichtung von Windows und Software, Treiberinstallation sowie Unterstützung bei PC- und Laptopproblemen.",s2Title:"Elektronik & Fehlersuche",s2Text:"Technische Prüfung und systematische Fehlersuche an geeigneten elektronischen Geräten und Baugruppen.",s3Title:"Technische Instandhaltung",s3Text:"Unterstützung bei Wartung, Funktionskontrolle und technischer Dokumentation von Geräten.",s4Title:"Drucker & Bürogeräte",s4Text:"Einrichtung, grundlegende Fehlerdiagnose und Unterstützung bei Druckern und Bürogeräten.",s5Title:"CNC & Produktion",s5Text:"Berufliche Erfahrung in der Bedienung von CNC-Maschinen und Produktionsanlagen – offen für passende Einsätze in Unternehmen.",s6Title:"Technische Unterstützung",s6Text:"Praktische Unterstützung bei Installation, Konfiguration und allgemeinen technischen Aufgaben nach Absprache.",scopeNote:"Hinweis: Elektroinstallationen an Gebäudeanlagen und zulassungspflichtige Arbeiten werden nicht angeboten. Umfang und Machbarkeit werden vorab abgestimmt.",
+aboutEyebrow:"Über mich",aboutTitle:"Technischer Hintergrund und praktische Erfahrung",aboutText:"Ich habe einen technischen Ausbildungshintergrund und praktische Erfahrung in Elektronik, Computer-Service, Fehlersuche und industrieller Produktion. Ich arbeite sorgfältig, lerne schnell und lege Wert auf klare Kommunikation.",skillsTitle:"Kompetenzen",languagesText:"Kommunikation auf Persisch, Türkisch, Englisch und Deutsch.",
+coopEyebrow:"Für Unternehmen",coopTitle:"Zusammenarbeit & berufliche Möglichkeiten",coopIntro:"Ich bin auch an einer Mitarbeit in technischen Teams interessiert – insbesondere in Elektronik, Reparatur, technischer Instandhaltung und CNC-Produktion.",step1Title:"Kontakt",step1Text:"Beschreiben Sie kurz Ihre Anfrage oder die offene Position.",step2Title:"Austausch",step2Text:"Wir besprechen Anforderungen, Aufgaben und mögliche Zusammenarbeit.",step3Title:"Nächster Schritt",step3Text:"Bei Interesse können Lebenslauf und weitere Informationen direkt angefragt werden.",
+contactEyebrow:"Kontakt",contactTitle:"Sprechen wir über Ihr Anliegen.",contactText:"Schreiben Sie mir direkt über WhatsApp. Bitte senden Sie eine kurze Beschreibung des Geräts oder Ihrer Anfrage."
+},
+fa:{
+navServices:"خدمات",navAbout:"درباره من",navCoop:"همکاری با شرکت‌ها",navContact:"تماس",
+eyebrow:"الکترونیک · تعمیرات · پشتیبانی فنی",heroTitle:"راهکارهای فنی. خدمات قابل اعتماد.",heroLead:"ارائه پشتیبانی فنی در زمینه الکترونیک، خدمات کامپیوتر و نگهداری تجهیزات در لونبورگ.",contactBtn:"ارتباط با من",servicesBtn:"مشاهده خدمات",
+servicesEyebrow:"خدمات من",servicesTitle:"پشتیبانی فنی",servicesIntro:"کمک عملی برای مشکلات فنی، با توضیح شفاف و هماهنگی قبلی.",
+s1Title:"خدمات کامپیوتر و لپ‌تاپ",s1Text:"عیب‌یابی، نصب و راه‌اندازی ویندوز و نرم‌افزار، نصب درایورها و پشتیبانی مشکلات کامپیوتر و لپ‌تاپ.",s2Title:"الکترونیک و عیب‌یابی",s2Text:"بررسی فنی و عیب‌یابی مرحله‌به‌مرحله دستگاه‌ها و بردهای الکترونیکی مناسب.",s3Title:"نگهداری فنی تجهیزات",s3Text:"کمک در سرویس، بررسی عملکرد و مستندسازی فنی تجهیزات.",s4Title:"پرینتر و تجهیزات اداری",s4Text:"راه‌اندازی، عیب‌یابی اولیه و پشتیبانی پرینترها و تجهیزات اداری.",s5Title:"CNC و تولید",s5Text:"دارای سابقه کاری در اپراتوری دستگاه‌های CNC و خطوط تولید؛ علاقه‌مند به فرصت‌های شغلی مناسب در شرکت‌ها.",s6Title:"پشتیبانی فنی",s6Text:"کمک در نصب، پیکربندی و انجام امور عمومی فنی با هماهنگی قبلی.",scopeNote:"توجه: خدمات سیم‌کشی و تأسیسات برق ساختمان یا کارهای نیازمند مجوز ارائه نمی‌شود. محدوده خدمات پیش از شروع هماهنگ خواهد شد.",
+aboutEyebrow:"درباره من",aboutTitle:"پیش‌زمینه فنی و تجربه عملی",aboutText:"دارای تحصیلات فنی و تجربه عملی در الکترونیک، خدمات کامپیوتر، عیب‌یابی و تولید صنعتی هستم. با دقت کار می‌کنم، سریع یاد می‌گیرم و به ارتباط شفاف اهمیت می‌دهم.",skillsTitle:"مهارت‌ها",languagesText:"امکان ارتباط به فارسی، ترکی، انگلیسی و آلمانی.",
+coopEyebrow:"ویژه شرکت‌ها",coopTitle:"همکاری و فرصت‌های شغلی",coopIntro:"علاقه‌مند به همکاری با تیم‌های فنی، به‌ویژه در زمینه الکترونیک، تعمیرات، نگهداری فنی و تولید CNC هستم.",step1Title:"ارتباط",step1Text:"درخواست یا موقعیت شغلی موردنظر خود را کوتاه توضیح دهید.",step2Title:"گفت‌وگو",step2Text:"درباره نیازها، وظایف و امکان همکاری صحبت می‌کنیم.",step3Title:"مرحله بعد",step3Text:"در صورت تمایل، رزومه و اطلاعات بیشتر قابل ارائه است.",
+contactEyebrow:"تماس",contactTitle:"درباره نیازتان صحبت کنیم.",contactText:"از طریق واتساپ پیام بدهید و لطفاً توضیح کوتاهی درباره دستگاه یا درخواستتان ارسال کنید."
+},
+en:{
+navServices:"Services",navAbout:"About me",navCoop:"Work with me",navContact:"Contact",
+eyebrow:"Electronics · Repair · Technical Support",heroTitle:"Technical solutions. Reliable service.",heroLead:"Practical technical support in electronics, computer services and equipment maintenance, based in Lüneburg.",contactBtn:"Get in touch",servicesBtn:"View services",
+servicesEyebrow:"What I offer",servicesTitle:"Technical support",servicesIntro:"Practical help with technical issues, with clear communication and prior agreement.",
+s1Title:"Computer & Laptop Service",s1Text:"Troubleshooting, Windows and software setup, driver installation, and support with PC and laptop issues.",s2Title:"Electronics & Troubleshooting",s2Text:"Technical checks and systematic fault-finding on suitable electronic devices and assemblies.",s3Title:"Technical Maintenance",s3Text:"Support with maintenance, function checks and technical documentation of equipment.",s4Title:"Printers & Office Equipment",s4Text:"Setup, basic fault diagnosis and support for printers and office equipment.",s5Title:"CNC & Production",s5Text:"Professional experience operating CNC machines and production equipment; interested in suitable opportunities with companies.",s6Title:"Technical Assistance",s6Text:"Practical help with installation, configuration and general technical tasks by prior arrangement.",scopeNote:"Please note: building electrical installations and work requiring special authorization are not offered. Scope and feasibility are agreed in advance.",
+aboutEyebrow:"About me",aboutTitle:"Technical background and hands-on experience",aboutText:"I have a technical educational background and practical experience in electronics, computer service, troubleshooting and industrial production. I work carefully, learn quickly and value clear communication.",skillsTitle:"Skills",languagesText:"Communication in Persian, Turkish, English and German.",
+coopEyebrow:"For companies",coopTitle:"Cooperation & career opportunities",coopIntro:"I am also interested in joining technical teams, particularly in electronics, repair, technical maintenance and CNC production.",step1Title:"Get in touch",step1Text:"Briefly describe your request or the position available.",step2Title:"Discuss",step2Text:"We can discuss requirements, responsibilities and possible cooperation.",step3Title:"Next step",step3Text:"A CV and further information can be provided upon request.",
+contactEyebrow:"Contact",contactTitle:"Let's discuss what you need.",contactText:"Message me directly on WhatsApp. Please include a short description of the device or your request."
+},
+tr:{
+navServices:"Hizmetler",navAbout:"Hakkımda",navCoop:"İş birliği",navContact:"İletişim",
+eyebrow:"Elektronik · Onarım · Teknik destek",heroTitle:"Teknik çözümler. Güvenilir hizmet.",heroLead:"Lüneburg merkezli elektronik, bilgisayar servisi ve cihaz bakımı alanlarında pratik teknik destek.",contactBtn:"İletişime geç",servicesBtn:"Hizmetleri gör",
+servicesEyebrow:"Sunduğum hizmetler",servicesTitle:"Teknik destek",servicesIntro:"Teknik sorunlarda açık iletişim ve önceden anlaşma ile pratik yardım.",
+s1Title:"Bilgisayar ve Laptop Servisi",s1Text:"Arıza tespiti, Windows ve yazılım kurulumu, sürücü yükleme ve bilgisayar sorunlarında destek.",s2Title:"Elektronik ve Arıza Tespiti",s2Text:"Uygun elektronik cihaz ve kartlarda teknik kontrol ve sistematik arıza tespiti.",s3Title:"Teknik Bakım",s3Text:"Cihazların bakımı, çalışma kontrolü ve teknik dokümantasyonu konusunda destek.",s4Title:"Yazıcı ve Ofis Ekipmanları",s4Text:"Yazıcı ve ofis ekipmanlarının kurulumu, temel arıza tespiti ve desteği.",s5Title:"CNC ve Üretim",s5Text:"CNC makineleri ve üretim ekipmanlarının kullanımında iş deneyimi; şirketlerde uygun iş fırsatlarıyla ilgileniyorum.",s6Title:"Teknik Yardım",s6Text:"Önceden anlaşarak kurulum, yapılandırma ve genel teknik işlerde pratik destek.",scopeNote:"Not: Bina elektrik tesisatı ve özel yetki gerektiren işler sunulmamaktadır. Hizmet kapsamı önceden kararlaştırılır.",
+aboutEyebrow:"Hakkımda",aboutTitle:"Teknik altyapı ve pratik deneyim",aboutText:"Elektronik, bilgisayar servisi, arıza tespiti ve endüstriyel üretim alanlarında teknik eğitim altyapısına ve pratik deneyime sahibim. Dikkatli çalışır, hızlı öğrenir ve açık iletişime önem veririm.",skillsTitle:"Yetkinlikler",languagesText:"Farsça, Türkçe, İngilizce ve Almanca iletişim.",
+coopEyebrow:"Şirketler için",coopTitle:"İş birliği ve kariyer fırsatları",coopIntro:"Özellikle elektronik, onarım, teknik bakım ve CNC üretimi alanlarında teknik ekiplerle çalışmakla ilgileniyorum.",step1Title:"İletişim",step1Text:"Talebinizi veya açık pozisyonu kısaca açıklayın.",step2Title:"Görüşme",step2Text:"Gereksinimleri, görevleri ve olası iş birliğini konuşalım.",step3Title:"Sonraki adım",step3Text:"Talep üzerine özgeçmiş ve ek bilgiler paylaşılabilir.",
+contactEyebrow:"İletişim",contactTitle:"İhtiyacınızı konuşalım.",contactText:"WhatsApp üzerinden doğrudan yazın. Lütfen cihaz veya talebiniz hakkında kısa bir açıklama ekleyin."
+}};
+function setLanguage(lang){
+ const dict=translations[lang]||translations.de;
+ document.documentElement.lang=lang;
+ document.documentElement.dir=lang==="fa"?"rtl":"ltr";
+ document.querySelectorAll("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(dict[key])el.textContent=dict[key]});
+}
+document.getElementById("language").addEventListener("change",e=>setLanguage(e.target.value));
+document.getElementById("year").textContent=new Date().getFullYear();
+setLanguage("de");
 </script>
-</body></html>
+</body>
+</html>
